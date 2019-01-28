@@ -1,267 +1,87 @@
-<p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-normal;vertical-align:baseline'><b>&nbsp;</b></p>
-
-<div style='border:solid #4472C4 3.0pt;padding:0cm 0cm 0cm 0cm;background:#4472C4'>
-
 <h1>GC Data Catalogue<span lang=EN-US>&nbsp;</span></h1>
-
-</div>
-
-<div style='border:solid #D9E2F3 3.0pt;padding:0cm 0cm 0cm 0cm;background:#D9E2F3'>
 
 <h2>CSV Header definition<span lang=EN-US>&nbsp;</span></h2>
 
-</div>
-
-<p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-normal;vertical-align:baseline'>This document describes the headings used in
+<p>This document describes the headings used in
 the Data Catalogue CSV files first published by each of the Geo6 organisations*
 in January 2019.  This information is also available as a JSON schema [https://raw.githubusercontent.com/OrdnanceSurvey/discoverability/master/GC-Data-Catalogue-csv-schema.json HERE].
 </p>
 
-<p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-normal;vertical-align:baseline'><span lang=EN-US style='font-size:12.0pt;
-font-family:"Times New Roman",serif'>&nbsp;</span></p>
-
-<table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0 width=604
- style='width:453.2pt;border-collapse:collapse'>
+<table>
  <tr>
-  <td width=175 valign=top style='width:131.45pt;border:solid #857DC9 1.0pt;
-  border-bottom:solid #857DC9 1.5pt;padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'><b>Column _Name<span style='color:#332D6B'>&nbsp;</span></b></p>
-  </td>
-  <td width=89 valign=top style='width:66.6pt;border-top:solid windowtext 1.0pt;
-  border-left:none;border-bottom:solid windowtext 1.5pt;border-right:solid windowtext 1.0pt;
-  padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'><b>Obligation<span style='color:#332D6B'>&nbsp;</span></b></p>
-  </td>
-  <td width=340 valign=top style='width:9.0cm;border-top:solid windowtext 1.0pt;
-  border-left:none;border-bottom:solid windowtext 1.5pt;border-right:solid windowtext 1.0pt;
-  padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'><b>Description<span style='color:#332D6B'>&nbsp;</span></b></p>
+  <th>Column _Name</th>
+  <th>Obligation</th>
+  <th>Description</th>
+ </tr>
+ <tr>
+  <td><b>Organisation</b></td>
+  <td>Mandatory</td>
+  <td>Organisation name or Organisation acronym.</td>
+ </tr>
+ <tr>
+  <td><b>Dataset_Title</b></td>
+  <td>Mandatory</td>
+  <td>Publishing Organisation’s official title for the dataset.</td>
+ </tr>
+ <tr>
+  <td><b>Abstract</b></td>
+  <td>Mandatory</td>
+  <td>Publishing Organisation’s description of the dataset.</td>
+ </tr>
+ <tr>
+  <td><b>INSPIRE_Theme</b></td>
+  <td>Mandatory</td>
+  <td>Semi-colon separated list of [https://inspire.ec.europa.eu/Themes/Data-Specifications/2892 INSPIRE Theme](s) best describing the dataset.</td>
+ </tr>
+ <tr>
+  <td><b>INSPIRE_Feature_Type</b></td>
+  <td>Conditional<sup><span style='font-size:8.5pt'>1</span></sup></td>
+  <td>Semi-colon separated list of the [http://inspire.ec.europa.eu/featureconcept INSPIRE Feature Type](s) best describing the dataset.
   </td>
  </tr>
  <tr>
-  <td width=175 valign=top style='width:131.45pt;border:solid windowtext 1.0pt;
-  border-top:none;background:#D6D3ED;padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'><b>Organisation<span style='color:#332D6B'>&nbsp;</span></b></p>
-  </td>
-  <td width=89 valign=top style='width:66.6pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#D6D3ED;padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'>Mandatory<span style='color:#332D6B'>&nbsp;</span></p>
-  </td>
-  <td width=340 valign=top style='width:9.0cm;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#D6D3ED;padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'>Organisation name or Organisation acronym.<span
-  style='color:#332D6B'>&nbsp;</span></p>
-  </td>
- </tr>
- <tr>
-  <td width=175 valign=top style='width:131.45pt;border:solid windowtext 1.0pt;
-  border-top:none;padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'><b>Dataset_Title<span style='color:#332D6B'>&nbsp;</span></b></p>
-  </td>
-  <td width=89 valign=top style='width:66.6pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'>Mandatory<span style='color:#332D6B'>&nbsp;</span></p>
-  </td>
-  <td width=340 valign=top style='width:9.0cm;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'>Publishing Organisation’s official title for
-  the dataset.<span style='color:#332D6B'>&nbsp;</span></p>
-  </td>
- </tr>
- <tr>
-  <td width=175 valign=top style='width:131.45pt;border:solid windowtext 1.0pt;
-  border-top:none;background:#D6D3ED;padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'><b>Abstract<span style='color:#332D6B'>&nbsp;</span></b></p>
-  </td>
-  <td width=89 valign=top style='width:66.6pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#D6D3ED;padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'>Mandatory<span style='color:#332D6B'>&nbsp;</span></p>
-  </td>
-  <td width=340 valign=top style='width:9.0cm;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#D6D3ED;padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'>Publishing Organisation’s description of the
-  dataset.<span style='color:#332D6B'>&nbsp;</span></p>
-  </td>
- </tr>
- <tr>
-  <td width=175 valign=top style='width:131.45pt;border:solid windowtext 1.0pt;
-  border-top:none;padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'><b>INSPIRE_Theme<span style='color:#332D6B'>&nbsp;</span></b></p>
-  </td>
-  <td width=89 valign=top style='width:66.6pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'>Mandatory<span style='color:#332D6B'>&nbsp;</span></p>
-  </td>
-  <td width=340 valign=top style='width:9.0cm;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'>Semi-colon separated list of [https://inspire.ec.europa.eu/Themes/Data-Specifications/2892 INSPIRE Theme](s) best describing the dataset.<span style='color:#332D6B'>&nbsp;</span></p>
-  </td>
- </tr>
- <tr>
-  <td width=175 valign=top style='width:131.45pt;border:solid windowtext 1.0pt;
-  border-top:none;background:#D6D3ED;padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'><b>INSPIRE_Feature_Type</b></p>
-  </td>
-  <td width=89 valign=top style='width:66.6pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#D6D3ED;padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'>Conditional<sup><span style='font-size:8.5pt'>1</span></sup><span
-  style='font-size:8.5pt;color:#332D6B'>&nbsp;</span></p>
-  </td>
-  <td width=340 valign=top style='width:9.0cm;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#D6D3ED;padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'>Semi-colon separated list of the [http://inspire.ec.europa.eu/featureconcept INSPIRE   Feature Type](s) best describing the dataset.</p>
-  </td>
- </tr>
- <tr>
-  <td width=175 valign=top style='width:131.45pt;border:solid windowtext 1.0pt;
-  border-top:none;padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'><b>GC_Theme<span style='color:#332D6B'>&nbsp;</span></b></p>
-  </td>
-  <td width=89 valign=top style='width:66.6pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'>Conditional<sup><span style='font-size:8.5pt'>2</span></sup><span
-  style='font-size:8.5pt;color:#332D6B'>&nbsp;</span></p>
-  </td>
-  <td width=340 valign=top style='width:9.0cm;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'>Semi-colon separated list of<span
-  style='color:#332D6B'> </span>keyword values drawn from other Industry vocabularies
+  <td><b>GC_Theme</b></td>
+  <td>Conditional<sup><span style='font-size:8.5pt'>2</span></sup></td>
+  <td>Semi-colon separated list of keyword values drawn from other Industry vocabularies
   – e.g. GEMET or industry terms in common usage, where INSPIRE definition is
-  not applicable.<span style='color:#332D6B'>&nbsp;</span></p>
-  </td>
+  not applicable.</td>
  </tr>
  <tr>
-  <td width=175 valign=top style='width:131.45pt;border:solid windowtext 1.0pt;
-  border-top:none;background:#D6D3ED;padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'><b>Constraints<span style='color:#332D6B'>&nbsp;</span></b></p>
-  </td>
-  <td width=89 valign=top style='width:66.6pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#D6D3ED;padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'>Optional<span style='color:#332D6B'>&nbsp;</span></p>
-  </td>
-  <td width=340 valign=top style='width:9.0cm;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#D6D3ED;padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'>This field outlines any licencing or
+  <td><b>Constraints</b></td>
+  <td>Optional</td>
+  <td>This field outlines any licencing or
   intellectual property constraints (where known) e.g. if a dataset is
-  published as part of a product or where another organisation has contributed
-  content to the dataset.<span style='color:#332D6B'>&nbsp;</span></p>
-  </td>
+  published as part of a product.</td>
  </tr>
  <tr>
-  <td width=175 valign=top style='width:131.45pt;border:solid windowtext 1.0pt;
-  border-top:none;padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'><b>Metadata_published_on_dguk<span
-  style='color:#332D6B'>&nbsp;</span></b></p>
-  </td>
-  <td width=89 valign=top style='width:66.6pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'>Mandatory<span style='color:#332D6B'>&nbsp;</span></p>
-  </td>
-  <td width=340 valign=top style='width:9.0cm;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'>A metadata record for this dataset exists on
-  DGUK.&nbsp;<span style='color:#332D6B'>&nbsp;</span></p>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'><span style='color:#332D6B'>&nbsp;</span></p>
-  </td>
+  <td><b>Metadata_published_on_dguk</b></td>
+  <td>Mandatory</td>
+  <td>A metadata record for this dataset exists on DGUK.
+<p>As a general rule, if a url is not published here, the values ‘Published’ or ‘Unpublished’ should be used.</p>
+</td>
  </tr>
  <tr>
-  <td width=175 valign=top style='width:131.45pt;border:solid windowtext 1.0pt;
-  border-top:none;background:#D6D3ED;padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'><b>Data_published<span style='color:#332D6B'>&nbsp;</span></b></p>
-  </td>
-  <td width=89 valign=top style='width:66.6pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#D6D3ED;padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'>Mandatory<span style='color:#332D6B'>&nbsp;</span></p>
-  </td>
-  <td width=340 valign=top style='width:9.0cm;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#D6D3ED;padding:.75pt .75pt .75pt .75pt'>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'>A free text field to capture where the data
-  is published.&nbsp;&nbsp;<span style='color:#332D6B'>&nbsp;</span></p>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'>This could be a list of products, with a
-  semi-colon separator where there are multiples&nbsp;<span style='color:#332D6B'>&nbsp;</span></p>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'>Or&nbsp;<span style='color:#332D6B'>&nbsp;</span></p>
-  <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;vertical-align:baseline'>Where possible a URL to the data will be
-  provided.<span style='color:#332D6B'>&nbsp;</span></p>
+  <td><b>Data_published</b></td>
+  <td>Mandatory</td>
+  <td>A free text field to capture where the data
+  is published. This could be a list of products, with a
+  semi-colon separator where there are multiples.
+<p>Where possible a URL to the data will be provided.</p>
   </td>
  </tr>
 </table>
 
-<p class=MsoNormal style='margin-top:5.0pt;margin-right:0cm;margin-bottom:0cm;
-margin-left:36.0pt;margin-bottom:.0001pt;line-height:normal;vertical-align:
-baseline'><b><i>Conditions</i></b><b><span lang=EN-US>&nbsp;</span></b></p>
+<p><b><i>Conditions</i></b></p>
 
-<p class=MsoNormal style='margin-top:5.0pt;margin-right:0cm;margin-bottom:0cm;
-margin-left:36.0pt;margin-bottom:.0001pt;line-height:normal;vertical-align:
-baseline'><sup><span style='font-size:8.5pt'>1</span></sup> When an INSPIRE
-Theme is either null or set as 'No Applicable Theme'&nbsp; INSPIRE_Feature_Type
-must be null<span lang=EN-US>&nbsp;</span></p>
+<p><sup><span style='font-size:8.5pt'>1</span></sup> When an INSPIRE
+Theme is either null or set as 'No Applicable Theme', INSPIRE_Feature_Type
+must be null.</p>
 
-<p class=MsoNormal style='margin-top:5.0pt;margin-right:0cm;margin-bottom:0cm;
-margin-left:36.0pt;margin-bottom:.0001pt;line-height:normal;vertical-align:
-baseline'><sup><span style='font-size:8.5pt'>2</span></sup> When an INSPIRE
-Theme is either null or set as 'No Applicable Theme' a Geo6 Theme must not be
-null.<span lang=EN-US>&nbsp;</span></p>
+<p><sup><span style='font-size:8.5pt'>2</span></sup> When an INSPIRE
+Theme is either null or set as 'No Applicable Theme', a Geo6 Theme must not be
+null.</p>
 
-<p class=MsoNormal style='margin-top:5.0pt;margin-right:0cm;margin-bottom:0cm;
-margin-left:36.0pt;margin-bottom:.0001pt;line-height:normal;vertical-align:
-baseline'><span lang=EN-US style='font-size:12.0pt;font-family:"Times New Roman",serif'>&nbsp;</span></p>
-
-<p class=MsoNormal>* British Geological Survey (BGS), Coal Authority (CA), HM
+<p>* British Geological Survey (BGS), Coal Authority (CA), HM
 Land Registry (LR), UK Hydrographic Office (UKHO), Valuation Office Agency
 (VoA) and the Ordnance Survey (OS). Collectively known as the ‘Geo6’ and
 working on behalf of the [https://www.gov.uk/government/organisations/geospatial-commission Geospatial Commission].</p>
