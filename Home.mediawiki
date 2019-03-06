@@ -16,7 +16,7 @@ in January 2019.  This information is also available as a JSON schema [https://
  <tr>
   <td><b>Organisation</b></td>
   <td>Mandatory</td>
-  <td>Organisation name or Organisation acronym.</td>
+  <td>Full name of the organisation responsible for the publication of this dataset.</td>
  </tr>
  <tr>
   <td><b>Dataset_Title</b></td>
