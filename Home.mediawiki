@@ -56,18 +56,18 @@ in January 2019.  This information is also available as a JSON schema [https://
  <tr>
   <td><b>Metadata_published_on_dguk</b></td>
   <td>Mandatory</td>
-  <td>A metadata record for this dataset exists on DGUK.
-<p>As a general rule, if a url is not published here, the values ‘Published’ or ‘Unpublished’ should be used.</p>
+  <td>A metadata record for this dataset exists on DGUK. ‘Published’ or ‘Unpublished’ should be used.
 </td>
  </tr>
  <tr>
   <td><b>Data_published</b></td>
   <td>Mandatory</td>
-  <td>A free text field to capture where the data
-  is published. This could be a list of products, with a
-  semi-colon separator where there are multiples.
-<p>Where possible a URL to the data will be provided.</p>
-  </td>
+  <td>This data is published though this may be as part of a product, and/or under licence. ‘Published’ or ‘Unpublished’ should be used.</td>
+ </tr>
+ <tr>
+  <td><b>Where_To_Find_More_Information </b></td>
+  <td>Mandatory</td>
+  <td>URLs and direct links to datasets or products.</td>
  </tr>
 </table>
 
