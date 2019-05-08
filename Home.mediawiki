@@ -40,7 +40,7 @@ in January 2019.  This information is also available as a JSON schema [https://
   </td>
  </tr>
  <tr>
-  <td><b>Geospatial_Commission_Theme</b></td>
+  <td><b>Other_Related_Themes</b></td>
   <td>Conditional<sup><span style='font-size:8.5pt'>2</span></sup></td>
   <td>Semi-colon separated list of keyword values drawn from other Industry vocabularies
   – e.g. GEMET or industry terms in common usage, where INSPIRE definition is
