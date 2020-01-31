@@ -81,6 +81,8 @@ must be null.</p>
 Theme is either null or set as 'No Applicable Theme', a Geo6 Theme must not be
 null.</p>
 
+<p>Note: if you want to know when this page changes, subscribe to https://github.com/OrdnanceSurvey/discoverability/wiki.atom (MS Outlook is a suitable client)</p>
+
 <p>* British Geological Survey (BGS), Coal Authority (CA), HM
 Land Registry (LR), UK Hydrographic Office (UKHO), Valuation Office Agency
 (VoA) and the Ordnance Survey (OS). Collectively known as the ‘Geo6’ and
