@@ -64,7 +64,7 @@ in January 2019.  This information is also available as a JSON schema [https://
   <td>Mandatory</td>
   <td>Indicates whether data is publicly available under licence* or statute as part of a product or service. 
 *Non-OGL (Open Government License) terms may apply. 
-‘Published’ or ‘Unpublished’ should be used.</td>
+‘Published’ or ‘Unpublished’ should be used, and if unpublished, a brief description of why.</td>
  </tr>
  <tr>
   <td><b>Where_To_Find_More_Information </b></td>
